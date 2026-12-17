@@ -3,7 +3,7 @@
 # Push: docker push labordigital/docker-base-images-v2:php82
 
 # Parent package is described here: https://hub.docker.com/_/php/
-FROM php:8.2.37-apache@sha256:ebc827bb44dccc44b4757d58349e95fd169d2fe423540cc0917637f2299ccbb0
+FROM php:8.2.37-apache@sha256:b5cfcd65a7151d92d0d7aa0a97b22493563dca30b9864ce7112a25d5bec6de09
 
 # Define author
 MAINTAINER LABOR.digital <info@labor.digital>
